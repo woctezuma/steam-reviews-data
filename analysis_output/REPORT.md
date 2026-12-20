@@ -1,23 +1,29 @@
 # Steam Reviews Data — Analysis Report
 
-Files analyzed: 1261 | total reviews: 1017757
+Files analyzed: 1250 | total reviews: 1017757
 
-## 1. Sentiment vs Steam score (top disagreements)
+## 1. Lexicon sentiment vs voted_up (lowest agreement, >=50 labeled English reviews)
 
-| appid | n | voted_up | sentiment_pos | diff |
+Overall agreement on 132888 labeled sampled reviews: 0.8939
+
+Reviews with no lexicon hits are excluded; up to 200 English reviews sampled per game.
+
+| appid | n | labeled | agreement | voted_up |
 |---|---|---|---|---|
-| 359050 | 7096 | 0.952 | 0.295 | -0.657 |
-| 469990 | 1012 | 0.933 | 0.295 | -0.638 |
-| 504770 | 664 | 0.920 | 0.285 | -0.635 |
-| 745880 | 3663 | 0.990 | 0.370 | -0.620 |
-| 495890 | 7637 | 0.956 | 0.340 | -0.616 |
-| 410320 | 3060 | 0.958 | 0.350 | -0.608 |
-| 712840 | 1159 | 0.950 | 0.346 | -0.604 |
-| 733990 | 783 | 0.953 | 0.350 | -0.603 |
-| 666020 | 526 | 0.926 | 0.330 | -0.596 |
-| 379980 | 1106 | 0.907 | 0.320 | -0.587 |
+| 410320 | 3060 | 117 | 0.624 | 0.958 |
+| 379980 | 1106 | 97 | 0.629 | 0.907 |
+| 678520 | 209 | 66 | 0.697 | 0.952 |
+| 666020 | 526 | 98 | 0.704 | 0.926 |
+| 416690 | 891 | 106 | 0.717 | 0.916 |
+| 733990 | 783 | 100 | 0.720 | 0.953 |
+| 523000 | 439 | 137 | 0.723 | 0.918 |
+| 248860 | 2963 | 138 | 0.725 | 0.912 |
+| 347620 | 4248 | 120 | 0.725 | 0.959 |
+| 644560 | 6431 | 111 | 0.739 | 0.964 |
 
 ## 2. Review spikes (>3x median month, top 30 games)
+
+Games need at least 6 active months and a median month of at least 10 reviews.
 
 | appid | month | reviews | median |
 |---|---|---|---|
@@ -61,6 +67,7 @@ Files analyzed: 1261 | total reviews: 1017757
 | 100h+ | 32472 | 0.9781 |
 
 Avg playtime (min): positive=1419, negative=646
+Median playtime (min): positive=410, negative=135
 
 ## 5. Free vs paid
 
